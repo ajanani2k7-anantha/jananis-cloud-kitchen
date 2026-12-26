@@ -1179,7 +1179,7 @@ function App() {
 
       <header className="navbar">
         <a href="#home" className="logo" onClick={goHome}>
-          Janani's <span>Cloud Kitchen â™¡</span>
+          Janani's <span>Cloud Kitchen ♡</span>
         </a>
 
         <nav className="nav-links">
@@ -1203,7 +1203,7 @@ function App() {
             <div className="hero-inner">
               <div>
                 <span className="hero-label">
-                  COOK â€¢ SHARE â€¢ DISCOVER
+                  COOK • SHARE • DISCOVER
                 </span>
 
                 <h1>
@@ -1211,7 +1211,7 @@ function App() {
                   <br />
                   South Indian
                   <br />
-                  Tradition â™¡
+                  Tradition 	♡
                 </h1>
 
                 <p>
@@ -1239,7 +1239,7 @@ function App() {
                     })
                   }
                 >
-                  Explore Recipes â†’
+                  Explore Recipes →
                 </button>
               </div>
 
@@ -1291,7 +1291,7 @@ function App() {
           <section className="section" id="explore">
             <div className="section-heading">
               <span className="eyebrow">
-                MADE WITH LOVE â™¡
+                MADE WITH LOVE ♡
               </span>
 
               <h2>
@@ -1315,7 +1315,7 @@ function App() {
                     <RecipePhoto recipe={recipe} />
 
                     <span className="image-label">
-                      JANANI'S KITCHEN â™¡
+                      JANANI'S KITCHEN ♡¡
                     </span>
                   </div>
 
@@ -1330,14 +1330,15 @@ function App() {
 
                     <div className="recipe-card-info">
                       <span>â—· {recipe.time || "30 mins"}</span>
-                      <span>â™¡ {recipe.servings || "4"} servings</span>
+                      <span>♡
+                        ¡ {recipe.servings || "4"} servings</span>
                     </div>
 
                     <button
                       className="view-recipe"
                       onClick={() => openRecipe(recipe)}
                     >
-                      View Recipe <span>â†’</span>
+                      View Recipe <span>→</span>
                     </button>
                   </div>
                 </article>
@@ -1346,7 +1347,7 @@ function App() {
 
             {filteredRecipes.length === 0 && (
               <div className="empty-state">
-                <h3>No recipes found â™¡</h3>
+                <h3>No recipes found ♡¡</h3>
 
                 <p>Try another search or category.</p>
 
@@ -1365,7 +1366,7 @@ function App() {
               WELCOME TO OUR LITTLE KITCHEN
             </span>
 
-            <h2>Janani's Cloud Kitchen â™¡</h2>
+            <h2>Janani's Cloud Kitchen ♡¡</h2>
 
             <p>
               A little space dedicated to South Indian vegetarian cooking.
@@ -1403,7 +1404,7 @@ function App() {
 
             <div className="detail-meta">
               â—· {selectedRecipe.time || "30 mins"}
-              &nbsp; â€¢ &nbsp;
+              &nbsp; • &nbsp;
               {selectedRecipe.servings || "4"} servings
             </div>
           </div>
@@ -1453,7 +1454,7 @@ function App() {
 
           {selectedRecipe.tip && (
             <div className="tip-box">
-              <h3>Janani's Kitchen Tip â™¡</h3>
+              <h3>Janani's Kitchen Tip ♡¡</h3>
               <p>{selectedRecipe.tip}</p>
             </div>
           )}
@@ -1481,7 +1482,7 @@ function App() {
               Ã—
             </button>
 
-            <h2>Share Your Recipe â™¡</h2>
+            <h2>Share Your Recipe ♡¡</h2>
 
             <p>
               Share your favourite homemade vegetarian recipe.
@@ -1620,7 +1621,7 @@ function App() {
                 className="submit-button"
                 disabled={saving}
               >
-                {saving ? "Sharing..." : "Share My Recipe â™¡"}
+                {saving ? "Sharing..." : "Share My Recipe ♡¡"}
               </button>
             </form>
           </div>
@@ -1635,7 +1636,7 @@ function App() {
 
       <footer className="footer">
         <h2>
-          Janani's <span>Cloud Kitchen â™¡</span>
+          Janani's <span>Cloud Kitchen ♡¡</span>
         </h2>
 
         <p>
