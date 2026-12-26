@@ -7,7 +7,6 @@ const STORAGE_KEY = "janani-cloud-recipes";
 const FALLBACK_IMAGE =
   "https://placehold.co/900x650/E5F4FF/315B7A?text=Janani%27s+Cloud+Kitchen";
 
-// South Indian vegetarian food photographs
 const FOOD_IMAGES = {
   idli: "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_sambar_and_coconut_chutney.jpg",
   dosa: "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_dosa_01.jpg",
@@ -26,7 +25,6 @@ const FOOD_IMAGES = {
   poriyal: "https://commons.wikimedia.org/wiki/Special:FilePath/Beans_and_carrot_poriyal.JPG",
 };
 
-const IDLI_IMAGE = FOOD_IMAGES.idli;
 const HERO_IMAGE = FOOD_IMAGES.meals;
 
 const categories = [
@@ -1211,7 +1209,7 @@ function App() {
                   <br />
                   South Indian
                   <br />
-                  Tradition 	♡
+                  Tradition ♡
                 </h1>
 
                 <p>
@@ -1221,7 +1219,7 @@ function App() {
                 </p>
 
                 <div className="search-box">
-                  <span>âŒ•</span>
+                  <span>⌕</span>
 
                   <input
                     type="search"
@@ -1315,7 +1313,7 @@ function App() {
                     <RecipePhoto recipe={recipe} />
 
                     <span className="image-label">
-                      JANANI'S KITCHEN ♡¡
+                      JANANI'S KITCHEN
                     </span>
                   </div>
 
@@ -1329,9 +1327,8 @@ function App() {
                     <p>{recipe.description}</p>
 
                     <div className="recipe-card-info">
-                      <span>â—· {recipe.time || "30 mins"}</span>
-                      <span>♡
-                        ¡ {recipe.servings || "4"} servings</span>
+                      <span>◷ {recipe.time || "30 mins"}</span>
+                      <span>{recipe.servings || "4"} servings</span>
                     </div>
 
                     <button
@@ -1347,7 +1344,7 @@ function App() {
 
             {filteredRecipes.length === 0 && (
               <div className="empty-state">
-                <h3>No recipes found ♡¡</h3>
+                <h3>No recipes found</h3>
 
                 <p>Try another search or category.</p>
 
@@ -1366,7 +1363,7 @@ function App() {
               WELCOME TO OUR LITTLE KITCHEN
             </span>
 
-            <h2>Janani's Cloud Kitchen ♡¡</h2>
+            <h2>Janani's Cloud Kitchen ♡</h2>
 
             <p>
               A little space dedicated to South Indian vegetarian cooking.
@@ -1390,7 +1387,7 @@ function App() {
               });
             }}
           >
-            â† Back to Recipes
+            ← Back to Recipes
           </button>
 
           <div className="detail-heading">
@@ -1403,7 +1400,7 @@ function App() {
             <p>{selectedRecipe.description}</p>
 
             <div className="detail-meta">
-              â—· {selectedRecipe.time || "30 mins"}
+              ◷ {selectedRecipe.time || "30 mins"}
               &nbsp; • &nbsp;
               {selectedRecipe.servings || "4"} servings
             </div>
@@ -1454,7 +1451,7 @@ function App() {
 
           {selectedRecipe.tip && (
             <div className="tip-box">
-              <h3>Janani's Kitchen Tip ♡¡</h3>
+              <h3>Janani's Kitchen Tip ♡</h3>
               <p>{selectedRecipe.tip}</p>
             </div>
           )}
@@ -1479,10 +1476,10 @@ function App() {
               disabled={saving}
               onClick={() => setShowAddForm(false)}
             >
-              Ã—
+              ×
             </button>
 
-            <h2>Share Your Recipe ♡¡</h2>
+            <h2>Share Your Recipe ♡</h2>
 
             <p>
               Share your favourite homemade vegetarian recipe.
@@ -1621,7 +1618,7 @@ function App() {
                 className="submit-button"
                 disabled={saving}
               >
-                {saving ? "Sharing..." : "Share My Recipe ♡¡"}
+                {saving ? "Sharing..." : "Share My Recipe"}
               </button>
             </form>
           </div>
@@ -1636,7 +1633,7 @@ function App() {
 
       <footer className="footer">
         <h2>
-          Janani's <span>Cloud Kitchen ♡¡</span>
+          Janani's <span>Cloud Kitchen ♡</span>
         </h2>
 
         <p>
@@ -1644,7 +1641,7 @@ function App() {
         </p>
 
         <p>
-          Â© {new Date().getFullYear()} Janani's Cloud Kitchen
+          © {new Date().getFullYear()} Janani's Cloud Kitchen
         </p>
       </footer>
     </div>
